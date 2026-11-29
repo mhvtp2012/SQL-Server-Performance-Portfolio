@@ -1,6 +1,14 @@
 
 # SQL Server Database Developer & Performance Tuning Specialist
 
+SQL Server Database Developer | Performance Tuning Specialist
+
+I specialize in SQL Server database development, query optimization, and performance tuning.
+
+My practical experience includes optimizing queries on large-scale tables, designing efficient indexes, analyzing execution plans, and reducing database resource consumption.
+
+This portfolio presents three anonymized real-world optimization cases, demonstrating measurable improvements in logical reads, CPU time, and query execution time.
+
 A collection of anonymized SQL Server performance-tuning case studies based on practical database optimization work.
 
 The portfolio demonstrates how execution-plan analysis, index design, filtered indexes, covering indexes, and query rewrites can significantly reduce logical reads and execution time on large SQL Server tables.
