@@ -93,6 +93,30 @@ An additional lookup-stage optimization rewrote a date-selection query to use `E
 └── .gitignore
 ```
 
+## Performance Improvement Overview
+
+The following chart compares the reduction in total logical reads across three real-world SQL Server optimization projects.
+
+```mermaid
+xychart-beta
+    title "Total Logical Reads Reduction (%)"
+    x-axis ["Candidate Lookup", "Analytical History", "Top-rank Report"]
+    y-axis "Reduction (%)" 0 --> 100
+    bar [99.91, 97.88, 99.82]
+```
+
+### Before vs After
+
+| Project | Before | After | Reduction |
+|---|---:|---:|---:|
+| Candidate Answer Lookup | 1,002,241 | 920 | 99.91% |
+| Analytical Course History | 135,738 | 2,879 | 97.88% |
+| Top-ranked Highschool Report | 186,320 | 334 | 99.82% |
+
+All values represent captured total logical reads from the original test environment.
+
+See [detailed performance metrics](evidence/performance_metrics.csv).
+
 ## Technical Skills Demonstrated
 
 - SQL Server execution-plan analysis
