@@ -1,0 +1,25 @@
+
+case_id,metric,stage,before,after,unit
+1,CandidateAnswersheets logical reads,Main query,1001929,608,reads
+1,Exams logical reads,Main query,312,312,reads
+1,Total logical reads,Main query,1002241,920,reads
+1,CPU time,Main query,3530,0,ms
+1,Elapsed time,Main query,473,43,ms
+1,Rows returned,Main query,5,5,rows
+2,AnalyticalCourses logical reads,Main query,134238,2837,reads
+2,Exams logical reads,Main query,1500,42,reads
+2,Total logical reads,Main query,135738,2879,reads
+2,CPU time,Main query,1470,15,ms
+2,Elapsed time,Main query,212,20,ms
+2,Rows returned,Main query,22,22,rows
+3,ReportCards logical reads,Main query,185843,30,reads
+3,Ranks logical reads,Main query,275,254,reads
+3,Exams logical reads,Main query,202,50,reads
+3,Total logical reads,Main query,186320,334,reads
+3,CPU time,Main query,530,0,ms
+3,Elapsed time,Main query,97,10,ms
+3,Rows returned,Main query,80,80,rows
+3,Ranks logical reads,Date lookup,25565,948,reads
+3,Exams logical reads,Date lookup,33,8,reads
+3,CPU time,Date lookup,610,0,ms
+3,Elapsed time,Date lookup,599,3,ms
