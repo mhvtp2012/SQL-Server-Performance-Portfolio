@@ -5,6 +5,26 @@ A collection of anonymized SQL Server performance-tuning case studies based on p
 
 The portfolio demonstrates how execution-plan analysis, index design, filtered indexes, covering indexes, and query rewrites can significantly reduce logical reads and execution time on large SQL Server tables.
 
+## Project Files & Reports
+
+### SQL Scripts
+
+| Case Study | SQL Script |
+|---|---|
+| Candidate Answer Lookup | [View SQL Script](SQL/01_candidate_answer_lookup.sql) |
+| Analytical Course History | [View SQL Script](SQL/02_analytical_course_history.sql) |
+| Top-ranked Highschool Report | [View SQL Script](SQL/03_top_rank_report.sql) |
+
+### Performance Evidence
+
+- [Before-and-After Performance Metrics](evidence/performance_metrics.csv)
+- [Evidence and Measurement Notes](evidence/README.md)
+
+### Portfolio Reports
+
+- [English Portfolio Report (PDF)](reports/SQL_Server_Performance_Portfolio_EN.pdf)
+- [Persian Portfolio Report (Word)](reports/SQL_Server_Performance_Portfolio_FA.docx)
+
 ## Case Studies
 
 ### 1. Candidate Answer Lookup
