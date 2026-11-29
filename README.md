@@ -52,7 +52,7 @@ An additional lookup-stage optimization rewrote a date-selection query to use `E
 ```text
 .
 ├── README.md
-├── sql/
+├── SQL/
 │   ├── 01_candidate_answer_lookup.sql
 │   ├── 02_analytical_course_history.sql
 │   └── 03_top_rank_report.sql
